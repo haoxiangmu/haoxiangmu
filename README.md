@@ -23,7 +23,7 @@
 
 </div>
 
-**[github-daily-rank](https://github.com/haoxiangmu/github-daily-rank)** —— 全品类日榜 Top 20 + AI & Agent 专区 + 币圈 & Web3 专区，每天北京时间 08:00 自动更新，按 24 小时 Star 涨幅排名，带排名变化（NEW / ↑ / ↓）和历史归档。中英文双语 README，数据口径公开透明。
+**[github-daily-rank](https://github.com/haoxiangmu/github-daily-rank)** —— 全品类日榜 Top 50 + AI & Agent 专区 Top 20 + 币圈 & Web3 专区 Top 20，每天北京时间 08:00 自动更新，按 24 小时 Star 涨幅排名，带排名变化（NEW / ↑ / ↓）和历史归档。中英文双语 README，数据口径公开透明。
 
 <div align="center">
 
@@ -33,9 +33,9 @@
 
 </div>
 
-| 📈 全品类日榜<br>Overall Daily Top 20 | 🤖 AI & Agent 专区<br>AI & Agent | ⛓️ 币圈 & Web3 专区<br>Crypto & Web3 |
+| 📈 全品类日榜<br>Overall Daily Top 50 | 🤖 AI & Agent 专区 Top 20<br>AI & Agent Top 20 | ⛓️ 币圈 & Web3 专区 Top 20<br>Crypto & Web3 Top 20 |
 |---|---|---|
-| [今日 Top 20<br>Today's Top 20](https://haoxiangmu.github.io/github-daily-rank/#main) | [AI & Agent 热门项目<br>Trending AI & Agent](https://haoxiangmu.github.io/github-daily-rank/#ai) | [币圈 & Web3 热门项目<br>Trending Crypto & Web3](https://haoxiangmu.github.io/github-daily-rank/#web3) |
+| [今日 Top 50<br>Today's Top 50](https://haoxiangmu.github.io/github-daily-rank/#main) | [AI & Agent 热门项目<br>Trending AI & Agent](https://haoxiangmu.github.io/github-daily-rank/#ai) | [币圈 & Web3 热门项目<br>Trending Crypto & Web3](https://haoxiangmu.github.io/github-daily-rank/#web3) |
 
 - 🌐 在线站点 Live Site：[haoxiangmu.github.io/github-daily-rank](https://haoxiangmu.github.io/github-daily-rank/)
 - 📚 历史归档 Archive：[每日榜单归档 Daily Archive](https://haoxiangmu.github.io/github-daily-rank/archive.html)
@@ -80,11 +80,11 @@
 
 ## 📈 Featured Project: GitHub Daily Trending Rank
 
-**[github-daily-rank](https://github.com/haoxiangmu/github-daily-rank)** — Overall Daily Top 20 + AI & Agent + Crypto & Web3, auto-updated daily at 08:00 Beijing time and ranked by 24-hour star growth, with rank changes (NEW / ↑ / ↓) and a full archive. Bilingual (Chinese / English) README with a transparent methodology.
+**[github-daily-rank](https://github.com/haoxiangmu/github-daily-rank)** — Overall Daily Top 50 + AI & Agent Top 20 + Crypto & Web3 Top 20, auto-updated daily at 08:00 Beijing time and ranked by 24-hour star growth, with rank changes (NEW / ↑ / ↓) and a full archive. Bilingual (Chinese / English) README with a transparent methodology.
 
-| 📈 Overall Daily Top 20 | 🤖 AI & Agent | ⛓️ Crypto & Web3 |
+| 📈 Overall Daily Top 50 | 🤖 AI & Agent Top 20 | ⛓️ Crypto & Web3 Top 20 |
 |---|---|---|
-| [Today's Top 20](https://haoxiangmu.github.io/github-daily-rank/#main) | [Trending AI & Agent](https://haoxiangmu.github.io/github-daily-rank/#ai) | [Trending Crypto & Web3](https://haoxiangmu.github.io/github-daily-rank/#web3) |
+| [Today's Top 50](https://haoxiangmu.github.io/github-daily-rank/#main) | [Trending AI & Agent](https://haoxiangmu.github.io/github-daily-rank/#ai) | [Trending Crypto & Web3](https://haoxiangmu.github.io/github-daily-rank/#web3) |
 
 - 🌐 **Live Site:** [haoxiangmu.github.io/github-daily-rank](https://haoxiangmu.github.io/github-daily-rank/)
 - 📚 **Archive:** [Daily ranking archive](https://haoxiangmu.github.io/github-daily-rank/archive.html)
