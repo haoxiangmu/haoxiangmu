@@ -4,10 +4,10 @@
 
 **关注开源趋势、AI & Agent 与币圈 & Web3 的开发者**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 
 [📈 主推项目 Featured Project](#-主推项目github-每日飙升榜) · [🛠️ 技术栈 Tech Stack](#️-技术栈-tech-stack) · [🔭 正在关注 Currently Exploring](#-正在关注-currently-exploring) · [🌐 English](#-hi-im-haoxiangmu-)
 
@@ -19,11 +19,19 @@
 
 <div align="center">
 
-[![GitHub 每日飙升榜](https://raw.githubusercontent.com/haoxiangmu/github-daily-rank/main/assets/banner.svg)](https://github.com/haoxiangmu/github-daily-rank)
+<a href="https://github.com/haoxiangmu/github-daily-rank"><img src="https://raw.githubusercontent.com/haoxiangmu/github-daily-rank/main/assets/banner.svg" alt="GitHub 每日飙升榜横幅" width="100%"></a>
 
 </div>
 
 **[github-daily-rank](https://github.com/haoxiangmu/github-daily-rank)** —— 全品类日榜 Top 20 + AI & Agent 专区 + 币圈 & Web3 专区，每天北京时间 08:00 自动更新，按 24 小时 Star 涨幅排名，带排名变化（NEW / ↑ / ↓）和历史归档。中英文双语 README，数据口径公开透明。
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/haoxiangmu/github-daily-rank/main/assets/share-card.svg" alt="今日全品类日榜 Top 5 分享卡" width="640">
+
+<sub>今日全品类日榜 Top 5 · Today's Overall Daily Top 5</sub>
+
+</div>
 
 | 📈 全品类日榜<br>Overall Daily Top 20 | 🤖 AI & Agent 专区<br>AI & Agent | ⛓️ 币圈 & Web3 专区<br>Crypto & Web3 |
 |---|---|---|
@@ -41,10 +49,10 @@
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 
 </div>
 
